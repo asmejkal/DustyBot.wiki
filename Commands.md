@@ -6,8 +6,8 @@ Help and bot-related commands.
 * `help` – Prints usage info.
 * `about` – Bot and version information.
 * `servers` – Lists all servers the bot is on.
-* `setavatar` – Changes the bot's avatar. Bot owner only.
-* `setname` – Changes the bot's username. Bot owner only.
+* `setavatar` – Changes the bot's avatar.
+* `setname` – Changes the bot's username.
 
 ## Cafe
 Daum Cafe feeds, including private boards.
@@ -55,9 +55,9 @@ Manages your credentials for use in other modules.
 * `credential remove` – Removes a saved credential.
 * `credential clear` – Removes all your saved credentials.
 * `credential list` – Lists all your saved credentials.
+
 ## Poll
 Public polls and surveys.
-
 * `poll start` – Starts a poll.
 * `poll end` – Ends a poll and announces results.
 * `poll results` – Checks results of a running poll.
@@ -90,11 +90,11 @@ Helps with server admin tasks.
 * `role giveall` – Assigns a role to everyone.
 * `role notin` – Checks for users who are missing a specified role.
 * `say` – Sends a specified message.
-* `dump settings` – Dumps all settings for a server. Bot owner only.
+* `dump settings` – Dumps all settings for a server.
 
 ## Owner
 Bot owner commands.
 
-* `setavatar` – Changes the bot's avatar. Bot owner only.
-* `setname` – Changes the bot's username. Bot owner only.
-* `dump settings` – Dumps all settings for a server. Bot owner only.
+* `setavatar` – Changes the bot's avatar.
+* `setname` – Changes the bot's username.
+* `dump settings` – Dumps all settings for a server.
