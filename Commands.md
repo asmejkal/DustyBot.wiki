@@ -91,10 +91,3 @@ Helps with server admin tasks.
 * `role notin` – Checks for users who are missing a specified role.
 * `say` – Sends a specified message.
 * `dump settings` – Dumps all settings for a server.
-
-## Owner
-Bot owner commands.
-
-* `setavatar` – Changes the bot's avatar.
-* `setname` – Changes the bot's username.
-* `dump settings` – Dumps all settings for a server.
