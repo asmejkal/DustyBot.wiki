@@ -1,4 +1,3 @@
-# Commands
 Use `help command` to view usage of a specific command.
 
 ## Self
