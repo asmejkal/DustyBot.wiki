@@ -6,8 +6,7 @@ Help and bot-related commands.
 * `help` – Prints usage info.
 * `about` – Bot and version information.
 * `servers` – Lists all servers the bot is on.
-* `setavatar` – Changes the bot's avatar.
-* `setname` – Changes the bot's username.
+* `feedback` – Suggest a modification or report an issue.
 
 ## Cafe
 Daum Cafe feeds, including private boards.
@@ -90,4 +89,3 @@ Helps with server admin tasks.
 * `role giveall` – Assigns a role to everyone.
 * `role notin` – Checks for users who are missing a specified role.
 * `say` – Sends a specified message.
-* `dump settings` – Dumps all settings for a server.
