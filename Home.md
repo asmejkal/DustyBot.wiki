@@ -14,4 +14,4 @@ A small multi-purpose bot built to fill the needs of kpop Discords.
 
 Complete list of commands [here](https://github.com/yebafan/DustyBot/wiki/Commands).
 
-If you have any questions or want to get the bot on your kpop-related server, message **Yebafan#3517** on Discord.
+If you have any questions or want to get the bot on your music-related server, message **Yebafan#3517** on Discord.
