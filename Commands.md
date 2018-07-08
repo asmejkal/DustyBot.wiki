@@ -19,10 +19,10 @@ Daum Cafe feeds, including private boards.
 Tracks comeback stats on YouTube.
 
 * `views` – Checks how comebacks are doing on YouTube.
-* `views add` – Adds a comeback.
-* `views remove` – Removes media info for a specified comeback.
-* `views rename` – Renames a category of comeback media info.
-* `views list` – Lists all comeback info.
+* `views add` – Adds a song.
+* `views remove` – Removes a song.
+* `views rename` – Renames a category or song.
+* `views list` – Lists all songs.
 
 ## Schedule
 Helps with tracking upcoming events.
@@ -57,6 +57,7 @@ Manages your credentials for use in other modules.
 
 ## Poll
 Public polls and surveys.
+
 * `poll start` – Starts a poll.
 * `poll end` – Ends a poll and announces results.
 * `poll results` – Checks results of a running poll.
