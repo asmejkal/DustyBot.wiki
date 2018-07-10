@@ -90,3 +90,4 @@ Helps with server admin tasks.
 * `role giveall` – Assigns a role to everyone.
 * `role notin` – Checks for users who are missing a specified role.
 * `say` – Sends a specified message.
+* `edit` – Edits a message sent by the say command.
