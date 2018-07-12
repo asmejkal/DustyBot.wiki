@@ -24,20 +24,23 @@ Tracks comeback stats on YouTube.
 * `views rename` – Renames a category or song.
 * `views list` – Lists all songs.
 
-## Schedule
-Helps with tracking upcoming events.
-
-* `schedule` – Shows the upcoming schedule.
-* `schedule add` – Adds a message to be used as source for the schedule.
-* `schedule remove` – Removes a message used as schedule source.
-* `schedule list` – Lists all schedule sources.
-* `schedule clear` – Removes all schedule sources.
-
 ## Events
 Reactions to server events.
 
 * `greet` – Sets or disables a greeting message.
 * `bye` – Sets or disables a goodbye message.
+
+## Schedule
+Helps with tracking upcoming events.
+
+* `schedule` – Shows the upcoming schedule.
+* `schedule create` – Creates a new editable message with schedule.
+* `schedule add` – Adds an existing message with schedule.
+* `schedule remove` – Removes a schedule message.
+* `schedule list` – Lists all schedule messages.
+* `schedule clear` – Removes all schedule messages.
+* `event add` – Adds an event to schedule.
+* `event remove` – Removes an event from schedule.
 
 ## Log
 Provides logging of server events.
